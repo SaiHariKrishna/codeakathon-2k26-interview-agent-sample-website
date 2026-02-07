@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Agent - Round 3</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="coding-container">
+        <header class="coding-header">
+            <div class="header-content">
+                <h1><i class="fas fa-laptop-code"></i> Round 3: Coding Challenge</h1>
+                <div class="timer" id="timer">
+                    <i class="fas fa-clock"></i>
+                    <span id="timeLeft">60:00</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="coding-progress">
+            <div class="progress-text">
+                Problem <span id="currentProblem">1</span> of <span id="totalProblems">2</span>
+            </div>
+        </div>
+
+        <main class="coding-content">
+            <div class="problem-container" id="problemContainer">
+                <!-- Problems will be loaded here -->
+            </div>
+
+            <div class="code-editor">
+                <div class="editor-header">
+                    <h4><i class="fas fa-code"></i> Your Solution</h4>
+                </div>
+                <textarea id="codeEditor" placeholder="Write your Python solution here..."></textarea>
+            </div>
+
+            <div class="coding-navigation">
+                <button id="testBtn" class="test-btn" onclick="testSolution()">
+                    <i class="fas fa-play"></i> Test Solution
+                </button>
+                <button id="prevProblemBtn" class="nav-btn" onclick="previousProblem()" disabled>
+                    <i class="fas fa-chevron-left"></i> Previous Problem
+                </button>
+                <button id="nextProblemBtn" class="nav-btn" onclick="nextProblem()">
+                    Next Problem <i class="fas fa-chevron-right"></i>
+                </button>
+                <button id="submitCodingBtn" class="submit-btn" onclick="submitCoding()" style="display: none;">
+                    <i class="fas fa-check"></i> Submit Solutions
+                </button>
+            </div>
+
+            <div class="test-results" id="testResults">
+                <!-- Test results will appear here -->
+            </div>
+        </main>
+    </div>
+
+    <script src="rounds/round3-questions.js"></script>
+    <script src="coding.js"></script>
+    <script>
+        initializeCoding();
+    </script>
+</body>
+</html>

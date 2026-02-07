@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Agent - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header class="header">
+            <div class="header-content">
+                <h1><i class="fas fa-user-tie"></i> Interview Agent</h1>
+                <button id="logoutBtn" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="welcome-section">
+                <h2><i class="fas fa-hand-wave"></i> Welcome to Your Interview Process!</h2>
+                <p>Ready to showcase your skills? Let's begin your journey!</p>
+            </div>
+
+            <div class="job-description">
+                <h3><i class="fas fa-briefcase"></i> Job Description</h3>
+                <div class="job-card">
+                    <h4>Software Engineer - Python & AI/ML</h4>
+                    <p><strong>Company:</strong> TechCorp Solutions</p>
+                    <p><strong>Location:</strong> Remote/Hybrid</p>
+                    <p><strong>Experience:</strong> 2-4 years</p>
+                    <div class="job-requirements">
+                        <h5>Key Requirements:</h5>
+                        <ul>
+                            <li>Strong foundation in Python programming</li>
+                            <li>Knowledge of AI/ML concepts and frameworks</li>
+                            <li>Problem-solving and analytical thinking</li>
+                            <li>Good communication skills</li>
+                            <li>Ability to work in agile environments</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="interview-rounds">
+                <h3><i class="fas fa-tasks"></i> Interview Process</h3>
+                <div class="rounds-container">
+                    <div class="round-card" id="round1">
+                        <div class="round-header">
+                            <i class="fas fa-clipboard-list"></i>
+                            <h4>Round 1: Screening</h4>
+                        </div>
+                        <div class="round-content">
+                            <p>Aptitude & Reasoning Assessment</p>
+                            <p><strong>Format:</strong> 20 Multiple Choice Questions</p>
+                            <p><strong>Duration:</strong> 30 minutes</p>
+                            <p><strong>Passing Score:</strong> 15/20</p>
+                        </div>
+                        <button class="round-btn" onclick="startRound(1)">
+                            <i class="fas fa-play"></i> Start Round 1
+                        </button>
+                    </div>
+
+                    <div class="round-card locked" id="round2">
+                        <div class="round-header">
+                            <i class="fas fa-code"></i>
+                            <h4>Round 2: Technical</h4>
+                        </div>
+                        <div class="round-content">
+                            <p>Python & AI/ML Knowledge Test</p>
+                            <p><strong>Format:</strong> 20 Multiple Choice Questions</p>
+                            <p><strong>Duration:</strong> 45 minutes</p>
+                            <p><strong>Passing Score:</strong> 15/20</p>
+                        </div>
+                        <button class="round-btn locked-btn" disabled>
+                            <i class="fas fa-lock"></i> Locked
+                        </button>
+                    </div>
+
+                    <div class="round-card locked" id="round3">
+                        <div class="round-header">
+                            <i class="fas fa-laptop-code"></i>
+                            <h4>Round 3: Coding</h4>
+                        </div>
+                        <div class="round-content">
+                            <p>Python Programming Challenge</p>
+                            <p><strong>Format:</strong> 2 Coding Problems</p>
+                            <p><strong>Duration:</strong> 60 minutes</p>
+                            <p><strong>Passing Score:</strong> Both problems correct</p>
+                        </div>
+                        <button class="round-btn locked-btn" disabled>
+                            <i class="fas fa-lock"></i> Locked
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

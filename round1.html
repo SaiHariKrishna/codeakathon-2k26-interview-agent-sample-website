@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Agent - Round 1</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="quiz-container">
+        <header class="quiz-header">
+            <div class="header-content">
+                <h1><i class="fas fa-clipboard-list"></i> Round 1: Screening</h1>
+                <div class="timer" id="timer">
+                    <i class="fas fa-clock"></i>
+                    <span id="timeLeft">30:00</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="quiz-progress">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <span class="progress-text">
+                Question <span id="currentQuestion">1</span> of <span id="totalQuestions">20</span>
+            </span>
+        </div>
+
+        <main class="quiz-content">
+            <div class="question-container" id="questionContainer">
+                <!-- Questions will be loaded here -->
+            </div>
+
+            <div class="quiz-navigation">
+                <button id="prevBtn" class="nav-btn" onclick="previousQuestion()" disabled>
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <button id="nextBtn" class="nav-btn" onclick="nextQuestion()">
+                    Next <i class="fas fa-chevron-right"></i>
+                </button>
+                <button id="submitBtn" class="submit-btn" onclick="submitQuiz()" style="display: none;">
+                    <i class="fas fa-check"></i> Submit Quiz
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="rounds/round1-questions.js"></script>
+    <script src="quiz.js"></script>
+    <script>
+        initializeQuiz(1);
+    </script>
+</body>
+</html>
